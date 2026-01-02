@@ -7,7 +7,7 @@ void setup() {
   Serial.begin(115200);
   Wire.begin();
   
-  // Wake up MPU6050
+  // Wake up MPU6050 
   Wire.beginTransmission(MPU_ADDR);
   Wire.write(0x6B);
   Wire.write(0);
